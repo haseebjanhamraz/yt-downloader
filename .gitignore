@@ -1,6 +1,5 @@
-# Node.js backend
-backend/node_modules/
-backend/dist/
+# Python backend
+backend/__pycache__/
 backend/.env
 
 # Native app (React Native)
