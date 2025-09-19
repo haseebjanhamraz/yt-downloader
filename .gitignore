@@ -1,0 +1,27 @@
+# Node.js backend
+backend/node_modules/
+backend/dist/
+backend/.env
+
+# Native app (React Native)
+native/node_modules/
+native/ios/build/
+native/android/app/build/
+
+# OS generated files #
+######################
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.log
+*.lock
+
+# IDEs and editors #
+##################
+.vscode/
+.idea/
+.cursor/
